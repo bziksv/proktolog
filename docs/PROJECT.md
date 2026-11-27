@@ -10,8 +10,8 @@ Bitrix-интернет-магазин проктологического обо
 |---|---|
 | GitHub | https://github.com/bziksv/proktolog |
 | **Git root** | `proktolog.su/` (= корень сайта на prod) |
-| Prod IP | `45.90.35.63` |
-| Prod path | `/var/www/proktolog.su/data/www/proktolog.su` |
+| Prod IP | `37.46.134.70` (`s4.prime-ltd.su`) |
+| Prod path | `/var/www/proktolog_su_usr/data/www/proktolog.su` |
 | Домен | https://proktolog.su |
 | Локально | http://127.0.0.1:8102/ |
 
@@ -110,8 +110,8 @@ Soft-режим:
 
 | | |
 |---|---|
-| SSH / host | `45.90.35.63` |
-| Path | `/var/www/proktolog.su/data/www/proktolog.su` |
+| SSH / host | `37.46.134.70` (`s4.prime-ltd.su`) |
+| Path | `/var/www/proktolog_su_usr/data/www/proktolog.su` |
 | Remote | https://github.com/bziksv/proktolog |
 
 ```bash
